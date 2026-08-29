@@ -69,14 +69,3 @@ The project produces:
 - ebitda_bridge.csv: waterfall view from baseline EBITDA to improved EBITDA
 - executive_summary.md: strategy memo for leadership
 
-## Resume Bullets
-
-Healthcare EBITDA Margin Transformation | Python, Excel, Financial Analysis, Benchmarking 2025
-
-- Built a driver-based hospital P&L model breaking EBITDA into revenue mix, occupancy, staff cost, procurement cost, and operating-expense levers.
-- Benchmarked 6-8 hospitals across productivity, utilization, cost structure, and EBITDA margin to identify margin leakage and performance gaps.
-- Simulated improvement levers across pricing, occupancy, procurement, and staff productivity, identifying a 150-250 bps EBITDA margin improvement opportunity.
-
-## Executive Framing
-
-This project is designed to emulate a strategy consulting engagement focused on EBITDA margin transformation. It combines financial analysis with operational levers to show where value can be created and what improvement path is realistic for a hospital network.
